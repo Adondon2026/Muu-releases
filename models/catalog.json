@@ -12,6 +12,18 @@
       "series": "软陶系列",
       "sizeBytes": 168284,
       "id": "muu-rabbit-official"
+    },
+    {
+      "id": "m-1795746662726",
+      "name": "芙莉莲",
+      "version": "1.0.0",
+      "author": "一亩用户",
+      "series": "芙莉莲",
+      "description": "飞行的芙莉莲",
+      "license": "Personal Share",
+      "sizeBytes": 671890,
+      "preview": "previews/m-1795746662726.png",
+      "package": "packages/m-1795746662726.muumodel"
     }
   ],
   "updatedAt": "2026-12-03"
