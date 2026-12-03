@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "description": "官方软陶风小白兔标准模型包，含完整动作标定，下载后可直接使用或二次编辑。",
+      "version": "1.0.0",
+      "name": "一亩小白兔（官方标准包）",
+      "package": "packages/muu-rabbit.muumodel",
+      "preview": "previews/muu-rabbit.png",
+      "author": "一亩官方",
+      "license": "CC-BY-NC-4.0",
+      "series": "软陶系列",
+      "sizeBytes": 168284,
+      "id": "muu-rabbit-official"
+    }
+  ],
+  "updatedAt": "2026-12-03"
+}
