@@ -67,7 +67,7 @@
 
 ## 快速开始
 
-1. 前往 **[Releases 最新版本页面](https://github.com/Adondon2026/Muu-releases/releases/latest)** 下载 `一亩-Muu-v0.1.0-Win64.exe`。
+1. 前往 **[Releases 最新版本页面](https://github.com/Adondon2026/Muu-releases/releases/latest)**，在 **Assets（发布附件）** 中下载 Windows 64 位的 `.exe` 文件。
 2. **双击即可运行**，无需安装（Windows 10 / 11 64 位，系统自带 WebView2 即可）。
 3. **关于 Windows SmartScreen 提示**：由于个人独立开发软件暂未购买商业代码签名证书，首次运行若 Windows 弹出「已保护你的电脑」，点击 **「更多信息」→「仍要运行」** 即可。
 4. **如何升级**：软件支持自动检测新版本；下载新版 `.exe` 直接替换运行即可，**所有任务记录、自定义模型与设置均会自动保留**。
@@ -84,4 +84,6 @@
 
 ## 反馈与建议
 
-如果你在使用中遇到任何问题，或有好玩的想法与建议，欢迎直接在本仓库提交 **[Issue](https://github.com/Adondon2026/Muu-releases/issues)**！
+- **[一亩来信](https://my.feishu.cn/share/base/form/shrcnGeYNlEJj3nBKxOFyhwFQNd)**：匿名反馈使用中遇到的问题，或分享你的建议。
+- **[回音墙](https://qke2u1l2ag.feishu.link/app/app_17k80atqx97)**：查看公开的来信与回复。
+- **[GitHub Issues](https://github.com/Adondon2026/Muu-releases/issues)**：也可以在这里报告问题或提建议。
