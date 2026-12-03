@@ -11,6 +11,8 @@
 [![Latest Release](https://img.shields.io/github/v/release/Adondon2026/Muu-releases?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=4c6f5f)](https://github.com/Adondon2026/Muu-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-5a7d95)](https://github.com/Adondon2026/Muu-releases/releases/latest)
 [![Local First](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8-100%25%20%E6%9C%AC%E5%9C%B0%E7%A6%BB%E7%BA%BF-a67c52)](#%E9%9A%90%E7%A7%81%E4%B8%8E%E6%95%B0%E6%8D%AE)
+[![Total Downloads](https://img.shields.io/github/downloads/Adondon2026/Muu-releases/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&color=4c6f5f)](https://github.com/Adondon2026/Muu-releases/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/Adondon2026/Muu-releases/latest/total?label=%E6%9C%80%E6%96%B0%E7%89%88%E4%B8%8B%E8%BD%BD&color=a67c52)](https://github.com/Adondon2026/Muu-releases/releases/latest)
 
 **[立即下载最新版本 (Windows 64 位)](https://github.com/Adondon2026/Muu-releases/releases/latest)**
 
